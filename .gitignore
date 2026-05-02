@@ -1,0 +1,12 @@
+# Racket / DrRacket
+*.zo
+*.dep
+compiled/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
